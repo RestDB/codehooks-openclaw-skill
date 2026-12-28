@@ -1,7 +1,7 @@
 ---
 name: codehooks-backend
 description: Build, deploy and debug apps, APIs, webhooks, cron jobs and automations on Codehooks.io, through the Codehooks remote MCP server or the coho CLI.
-version: 2.0.0
+version: 2.0.1
 metadata: { "openclaw": { "emoji": "🪝", "homepage": "https://codehooks.io/docs/ai-agent-setup" } }
 ---
 
