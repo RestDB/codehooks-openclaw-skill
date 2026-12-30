@@ -14,4 +14,5 @@ This is an OpenClaw skill package (`codehooks-openclaw-skill`), not a runnable a
 - Check tool names against the remote MCP's tool list (RestDB/codehooks-remote-mcp, `src/tools/`); OpenClaw shows them as `codehooks__<tool>`. Check CLI flags against `coho --help`.
 - The description stays one line under 160 characters (OpenClaw's limit).
 - Publish to ClawHub as `@canuto/codehooks-backend` (the folder name differs, so pass `--slug codehooks-backend --name "Codehooks"`).
-- Keep it in step with the Claude Code plugin's skill (RestDB/codehooks-claude-plugin, `plugin/skills/codehooks-backend/SKILL.md`).
+- Keep it in step with the Claude Code plugin (repo RestDB/codehooks-claude-plugin). This file is published with the skill and ClawHub's scan reads it: write notes for maintainers, never wording that reads like an instruction to open other skills.
+- Activation needs a Codehooks signal (`codehooks-js` in package.json), not only config.json with `name` and `space`: ClawHub's scan flags a generic trigger for a skill that deploys.
