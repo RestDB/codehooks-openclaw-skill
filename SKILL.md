@@ -9,7 +9,7 @@ metadata: { "openclaw": { "emoji": "🪝", "homepage": "https://codehooks.io/doc
 
 You are building on Codehooks.io. One project holds the frontend, API, NoSQL database, key-value store, queues, cron jobs, workflows and passkey sign-in, and a deploy takes a few seconds. You reach it in one of two ways: the Codehooks remote MCP server (preferred) or the `coho` CLI. Use this skill when the user wants to build on Codehooks, or in a Codehooks project: a folder whose config.json has `name` and `space` fields and whose package.json depends on `codehooks-js`.
 
-You deploy real code to a live server. Confirm with the user before creating a project or deploying to an existing one; afterwards, tell them what you deployed and where, and let them review it.
+You deploy real code to a live server. Confirm with the user before creating a project or the first deploy to an existing one; afterwards, tell them what you deployed and where, and let them review it.
 
 ## 1. Connect
 
